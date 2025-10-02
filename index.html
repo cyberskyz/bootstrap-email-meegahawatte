@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Email Template</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <nav class="navbar navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="#">My Email</a>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search mail" aria-label="Search">
+        <button class="btn btn-light" type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <!-- Main Layout -->
+  <div class="container-fluid mt-3">
+    <div class="row">
+
+      <!-- Sidebar / Folders -->
+      <aside class="col-12 col-md-3 col-lg-2 mb-3">
+        <div class="d-grid gap-2 mb-3">
+          <!-- Compose opens modal -->
+          <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#composeModal">Compose</button>
+        </div>
+        <div class="list-group">
+          <a href="#" class="list-group-item list-group-item-action active">Inbox</a>
+          <a href="#" class="list-group-item list-group-item-action">Sent</a>
+          <a href="#" class="list-group-item list-group-item-action">Drafts</a>
+          <a href="#" class="list-group-item list-group-item-action">Trash</a>
+        </div>
+      </aside>
+
+      <!-- Email List -->
+      <section class="col-12 col-md-5 col-lg-4 mb-3">
+        <div class="list-group">
+          <a href="#" class="list-group-item list-group-item-action active">
+            <h6 class="mb-1">John Wick</h6>
+            <p class="mb-1">Meeting tomorrow at 10 AM</p>
+          </a>
+          <a href="#" class="list-group-item list-group-item-action">
+            <h6 class="mb-1">Bruce Lee</h6>
+            <p class="mb-1">Project update attached</p>
+          </a>
+          <a href="#" class="list-group-item list-group-item-action">
+            <h6 class="mb-1">Sylvester Stallone</h6>
+            <p class="mb-1">Weekend plans?</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Selected Email -->
+      <article class="col-12 col-md-7 col-lg-6 mb-3">
+        <div class="card shadow-lg">
+          <div class="card-body">
+            <h5 class="card-title">Meeting tomorrow at 10 AM</h5>
+            <h6 class="card-subtitle mb-2 text-muted">From:John Wick</h6>
+            <p class="card-text">
+              Hi there, just a reminder that we have a meeting scheduled tomorrow at 10 AM in the conference room.
+              Please bring the latest project updates.  
+              <br><br>
+              Thanks,<br>
+              John
+            </p>
+
+            <!-- Reply Section -->
+            <div class="d-flex gap-2">
+              <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#replyModal">Reply</button>
+              <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#replyModal">Forward</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- Compose Modal -->
+  <div class="modal fade" id="composeModal" tabindex="-1" aria-labelledby="composeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="composeModalLabel">New Message</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <input type="text" class="form-control mb-2" placeholder="To:">
+          <input type="text" class="form-control mb-2" placeholder="Subject:">
+          <textarea class="form-control" rows="6" placeholder="Write your message..."></textarea>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button class="btn btn-success">Send</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reply Modal -->
+  <div class="modal fade" id="replyModal" tabindex="-1" aria-labelledby="replyModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="replyModalLabel">Reply to John Doe</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <textarea class="form-control" rows="5" placeholder="Type your reply here..."></textarea>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button class="btn btn-success">Send Reply</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

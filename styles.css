@@ -1,0 +1,37 @@
+/* General styling */
+body {
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar styling */
+aside .list-group-item {
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+aside .list-group-item:hover {
+  background-color: #6e7275; /* light gray hover */
+}
+
+/* Email list styling */
+section .list-group-item {
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+section .list-group-item:hover {
+  background-color: #6e7275; /* subtle hover effect */
+  
+}
+
+/* Email content card */
+.card {
+  border-radius: 12px;
+}
+
+/* Textarea */
+textarea {
+  resize: none;
+}
+
